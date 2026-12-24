@@ -1,0 +1,30 @@
+{
+  "name": "SatuUsaha HRIS · POS · Accounting",
+  "short_name": "SatuUsaha",
+  "description": "Kelola karyawan, penjualan, stok, dan keuangan.",
+  "lang": "id-ID",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#11142d",
+  "orientation": "any",
+  "id": "/",
+  "scope": "/",
+  "shortcuts": [{"name":"Kasir Offline","url":"/kasir"}],
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/satuusaha-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/satuusaha-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

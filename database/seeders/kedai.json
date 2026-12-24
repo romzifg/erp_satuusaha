@@ -1,0 +1,188 @@
+{
+  "materials": {
+    "coffee": [
+      "Kopi arabika",
+      "gram",
+      150,
+      1000,
+      200
+    ],
+    "milk": [
+      "Susu segar",
+      "ml",
+      20,
+      2000,
+      500
+    ],
+    "syrup": [
+      "Sirup gula aren",
+      "ml",
+      40,
+      500,
+      100
+    ],
+    "cup": [
+      "Gelas dan tutup",
+      "set",
+      800,
+      50,
+      10
+    ],
+    "tea": [
+      "Teh melati",
+      "kantong",
+      1000,
+      20,
+      5
+    ],
+    "cocoa": [
+      "Cokelat bubuk",
+      "gram",
+      120,
+      300,
+      50
+    ],
+    "bread": [
+      "Roti mentega",
+      "pcs",
+      5500,
+      8,
+      4
+    ],
+    "water": [
+      "Air mineral",
+      "ml",
+      1,
+      5000,
+      1000
+    ]
+  },
+  "menu": {
+    "latte": [
+      "Kopi susu gula aren",
+      22000,
+      {
+        "coffee": 18,
+        "milk": 120,
+        "syrup": 15,
+        "cup": 1
+      }
+    ],
+    "americano": [
+      "Americano",
+      18000,
+      {
+        "coffee": 18,
+        "water": 150,
+        "cup": 1
+      }
+    ],
+    "tea": [
+      "Teh melati gula aren",
+      12000,
+      {
+        "tea": 1,
+        "syrup": 15,
+        "water": 150,
+        "cup": 1
+      }
+    ],
+    "chocolate": [
+      "Cokelat susu",
+      20000,
+      {
+        "cocoa": 20,
+        "milk": 150,
+        "cup": 1
+      }
+    ],
+    "bread": [
+      "Roti mentega",
+      10000,
+      {
+        "bread": 1
+      }
+    ]
+  },
+  "orders": [
+    [
+      "Tunai",
+      {
+        "latte": 2,
+        "bread": 1
+      },
+      60000
+    ],
+    [
+      "QRIS",
+      {
+        "americano": 1,
+        "tea": 2
+      }
+    ],
+    [
+      "Transfer",
+      {
+        "chocolate": 2,
+        "bread": 2
+      }
+    ],
+    [
+      "Tunai",
+      {
+        "americano": 2,
+        "bread": 1
+      },
+      50000
+    ],
+    [
+      "QRIS",
+      {
+        "latte": 1,
+        "chocolate": 1
+      }
+    ],
+    [
+      "Tunai",
+      {
+        "tea": 1,
+        "latte": 1
+      },
+      50000
+    ]
+  ],
+  "entries": [
+    [
+      "Pendapatan",
+      "Sewa ruang",
+      "Pertemuan komunitas",
+      75000
+    ],
+    [
+      "Beban",
+      "Listrik",
+      "Listrik kedai",
+      45000
+    ],
+    [
+      "Beban",
+      "Transportasi",
+      "Pengiriman pesanan",
+      15000
+    ],
+    [
+      "Beban",
+      "Kebersihan",
+      "Perlengkapan kebersihan",
+      20000
+    ]
+  ],
+  "tokens": [
+    "20261215-0001-4000-8000-000000000000",
+    "20261215-0001-4000-8000-000000000001",
+    "20261215-0001-4000-8000-000000000002",
+    "20261215-0001-4000-8000-000000000003",
+    "20261215-0001-4000-8000-000000000004",
+    "20261215-0001-4000-8000-000000000005"
+  ]
+}

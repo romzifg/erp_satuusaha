@@ -1,0 +1,23 @@
+{
+  "id": "/kasir",
+  "start_url": "/kasir",
+  "scope": "/kasir",
+  "name": "Kasir SatuUsaha",
+  "short_name": "Kasir SU",
+  "lang": "id-ID",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#11142d",
+  "icons": [
+    {
+      "src": "/satuusaha-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/satuusaha-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

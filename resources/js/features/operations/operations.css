@@ -1,0 +1,44 @@
+.ops {
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+}
+.ops :is(input, select) {
+    display: block;
+    min-width: 0;
+    width: 100%;
+    height: 46px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: white;
+    padding: 0 10px;
+    color: #0f172a;
+    font-size: 16px;
+    font-weight: 400;
+}
+.ops button {
+    min-height: 44px;
+}
+.ops .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+.ops .notice {
+    color: #475569;
+    line-height: 1.6;
+}
+#ops-print {
+    display: none;
+}
+@media print {
+    body:has(#ops-print) > *:not(#ops-print) {
+        display: none !important;
+    }
+    #ops-print {
+        display: block;
+        padding: 12mm;
+        color: #111;
+    }
+}

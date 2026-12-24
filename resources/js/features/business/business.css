@@ -1,0 +1,140 @@
+.business {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.business label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+.business :is(input:not([type='checkbox']), select, textarea, button) {
+  border: 1px solid #dce2ed;
+  border-radius: 11px;
+  padding: 10px 12px;
+  min-height: 44px;
+  background: white;
+}
+.business :is(input:not([type='checkbox']), select, textarea) {
+  min-width: 0;
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  color: #0f172a;
+  font-weight: 400;
+  font-size: 16px;
+}
+.business button {
+  min-width: 44px;
+  font-weight: 600;
+  color: #334155;
+  transition: background 0.15s;
+}
+.business button:enabled:hover {
+  background: #eef2ff;
+  border-color: #818cf8;
+}
+.business button.primary {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: white;
+}
+.business button.primary:enabled:hover {
+  background: #4338ca;
+}
+.business :disabled {
+  opacity: 0.53;
+  cursor: not-allowed;
+}
+.business .split {
+  display: grid;
+  gap: 16px;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 800px) {
+  .business .split {
+    grid-template-columns: minmax(0, 1.55fr) minmax(310px, 1fr);
+  }
+}
+.business .register button {
+  min-width: 44px;
+  touch-action: manipulation;
+}
+.business .register .cart-link {
+  grid-row: 2;
+  min-height: 48px;
+}
+@media (min-width: 720px) {
+  .business .split.register {
+    grid-template-columns: minmax(0, 1.55fr) minmax(304px, 1fr);
+  }
+  .business .register .cart-link {
+    display: none;
+  }
+  .business .checkout {
+    position: sticky;
+    top: 86px;
+    max-height: calc(100dvh - 190px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+@media (min-width: 1024px) {
+  .business .checkout {
+    max-height: calc(100dvh - 104px);
+  }
+}
+.business .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+.business .row:last-child {
+  border: none;
+}
+.business small {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.ticket {
+  margin: auto;
+  background: white;
+  color: black;
+  font: 12px/1.45 monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  padding: 3mm;
+}
+.ticket hr {
+  border-top: 1px dashed black;
+  margin: 8px 0;
+}
+#print-ticket {
+  display: none;
+}
+@media print {
+  body:has(#print-ticket) {
+    background: white !important;
+    min-width: 0;
+  }
+  body:has(#print-ticket) > *:not(#print-ticket) {
+    display: none !important;
+  }
+  #print-ticket {
+    display: block;
+    margin: 0;
+  }
+  #print-ticket .ticket {
+    margin: 0;
+  }
+  @page {
+    margin: 0;
+  }
+}

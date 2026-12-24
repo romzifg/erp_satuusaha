@@ -1,0 +1,8 @@
+export { HRDashboard } from './HRDashboard'
+export { HRAttendanceMgmt } from './HRAttendanceMgmt'
+export { HRLeaveMgmt } from './HRLeaveMgmt'
+export { HRUsersMgmt } from './HRUserMgmt'
+export { HRDivisionMgmt } from './HRDivisionMgmt'
+export { HRLocationSetting } from './HRLocationSetting'
+export { HRApprovalSetting } from './HRApprovalSetting'
+export { HRReports } from './HRReports'
